@@ -148,7 +148,7 @@ Read https://raw.githubusercontent.com/The-Syntax-Slayer/skill-genie/main/instal
 
 ## License
 
-MIT © Feifei Kosonen
+MIT © Samad Shaikh
 
 ## Star History
 
